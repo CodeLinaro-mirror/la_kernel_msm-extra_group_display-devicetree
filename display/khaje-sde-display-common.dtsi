@@ -98,7 +98,7 @@
 	qcom,mdss-dsi-panel-status-value = <0x1c>;
 	qcom,mdss-dsi-panel-on-check-value = <0x1c>;
 	qcom,mdss-dsi-panel-status-read-length = <1>;
-	qcom,dsi-select-clocks = "mux_byte_clk0", "mux_pixel_clk0";
+        qcom,dsi-select-clocks = "pll_byte_clk0", "pll_dsi_clk0";
 	qcom,ulps-enabled;
 	qcom,dsi-dyn-clk-enable;
 	qcom,dsi-dyn-clk-list =
@@ -111,6 +111,8 @@
 			qcom,default-topology-index = <0>;
 			qcom,partial-update-enabled = "single_roi";
 			qcom,panel-roi-alignment = <40 40 40 40 40 40>;
+			qcom,dsi-dyn-clk-list =
+				<944315056 928576464 932511112 936445760 940380400>;
 		};
 
 		timing@1 {
@@ -118,6 +120,8 @@
 					08 09 02 04 00 1D 18];
 			qcom,display-topology = <1 0 1>;
 			qcom,default-topology-index = <0>;
+			qcom,dsi-dyn-clk-list =
+				<944315056 928576464 932511112 936445760 940380400>;
 		};
 	};
 };
@@ -129,7 +133,7 @@
 	qcom,mdss-dsi-panel-status-command-state = "dsi_lp_mode";
 	qcom,mdss-dsi-panel-status-value = <0x9c>;
 	qcom,mdss-dsi-panel-status-read-length = <1>;
-	qcom,dsi-select-clocks = "mux_byte_clk0", "mux_pixel_clk0";
+        qcom,dsi-select-clocks = "pll_byte_clk0", "pll_dsi_clk0";
 	qcom,mdss-dsi-display-timings {
 		timing@0 {
 			qcom,mdss-dsi-panel-phy-timings = [00 18 06 06 21 20 06
@@ -147,7 +151,7 @@
 	qcom,mdss-dsi-panel-status-command-state = "dsi_lp_mode";
 	qcom,mdss-dsi-panel-status-value = <0x9c>;
 	qcom,mdss-dsi-panel-status-read-length = <1>;
-	qcom,dsi-select-clocks = "mux_byte_clk0", "mux_pixel_clk0";
+        qcom,dsi-select-clocks = "pll_byte_clk0", "pll_dsi_clk0";
 	qcom,mdss-dsi-display-timings {
 		timing@0 {
 			qcom,mdss-dsi-panel-phy-timings = [00 1e 08 08 24 22 08
@@ -159,7 +163,7 @@
 };
 
 &dsi_sim_vid {
-	qcom,dsi-select-clocks = "mux_byte_clk0", "mux_pixel_clk0";
+        qcom,dsi-select-clocks = "pll_byte_clk0", "pll_dsi_clk0";
 	qcom,mdss-dsi-display-timings {
 		timing@0 {
 			qcom,mdss-dsi-panel-phy-timings = [01 09 01 01 1B 1B 01
