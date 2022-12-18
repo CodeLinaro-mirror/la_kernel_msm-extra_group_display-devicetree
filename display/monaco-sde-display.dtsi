@@ -181,10 +181,7 @@
 	qcom,skip-panel-power-off;
 	qcom,mdss-dsi-t-clk-post = <0x07>;
 	qcom,mdss-dsi-t-clk-pre = <0x0A>;
-	qcom,dsi-select-clocks = "mux_byte_clk0", "mux_pixel_clk0",
-				"src_byte_clk0", "src_pixel_clk0",
-				"shadow_byte_clk0", "shadow_pixel_clk0",
-				"xo_byte_clk0", "xo_pixel_clk0";
+	qcom,dsi-select-clocks = "pll_byte_clk0", "pll_dsi_clk0";
 
 	qcom,mdss-dsi-display-timings {
 		timing@0 {
