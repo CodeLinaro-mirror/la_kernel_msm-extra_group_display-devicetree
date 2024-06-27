@@ -3,3 +3,8 @@
 &sde_dp {
 	status = "disabled";
 };
+
+&mdss_mdp {
+	/delete-property/ connectors;
+	connectors = <&smmu_sde_unsec &smmu_sde_sec &sde_wb &sde_dsi>;
+};
