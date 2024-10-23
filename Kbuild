@@ -65,6 +65,9 @@ dtbo-$(CONFIG_ARCH_TRINKET) += display/trinket-sde.dtbo \
 		display/trinket-sde-display-iot-dp-idp-overlay.dtbo \
 		display/trinket-sde-display-iot-dp-usbc-idp-overlay.dtbo
 
+dtbo-$(CONFIG_ARCH_SCUBA) += display/scuba-iot-sde.dtbo \
+                display/scuba-iot-sde-display-idp-overlay.dtbo
+
 always-y    := $(dtb-y) $(dtbo-y)
 subdir-y    := $(dts-dirs)
 clean-files    := *.dtb *.dtbo
